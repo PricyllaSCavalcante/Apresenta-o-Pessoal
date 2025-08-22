@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricylla Cavalcante — Apresentação</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-badge">PC</span>
+        <span>Pricylla Cavalcante</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#atuacao">Atuação</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <span class="chip">Apresentação</span>
+        <h1>Olá! Eu sou <span style="color:var(--pink-600)">Pricylla Cavalcante</span></h1>
+        <p class="tagline">Professora Universitária • Desenvolvedora Frontend</p>
+        <p>
+          Tenho <strong>30 anos</strong> e atuo na interseção entre educação e tecnologia. Amo transformar ideias em
+          produtos digitais acessíveis e bonitos, com foco em experiências web.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contato">Fale comigo</a>
+          <button class="btn btn-ghost" id="copyEmail">Copiar e-mail</button>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <div class="avatar" aria-hidden="true">PC</div>
+        <div>
+          <strong>Pricylla Cavalcante</strong>
+          <div style="color:var(--muted); font-size:.95rem;">30 anos • Recife, Brasil</div>
+        </div>
+        <div class="chips" aria-label="Funções">
+          <span class="pill">Docência</span>
+          <span class="pill">Frontend</span>
+          <span class="pill">Web Acessível</span>
+        </div>
+      </aside>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <h2 class="section-title">Sobre mim</h2>
+      <div class="card">
+        <p>
+          Sou <strong>Professora Universitária</strong> e <strong>Desenvolvedora Frontend</strong>. Minha formação acadêmica inclui
+          graduação, mestrado, licenciatura e doutorado — uma trajetória que une gestão, computação e impacto social.
+        </p>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+      <h2 class="section-title">Formação Acadêmica</h2>
+      <div class="grid">
+        <div class="col-6">
+          <div class="edu card">
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <h4>Doutorado em Engenharia de Computação</h4>
+                <p>Ênfase em tecnologia e educação.</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <h4>Licenciatura em Computação — UFRPE</h4>
+                <p>Formação pedagógica e tecnológica.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="edu card">
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <h4>Mestrado em Gestão do Desenvolvimento Local Sustentável — FCAP/UPE</h4>
+                <p>Desenvolvimento sustentável e inovação.</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <h4>Graduação em Administração — FCAP/UPE</h4>
+                <p>Gestão, processos e estratégia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATUAÇÃO -->
+    <section id="atuacao">
+      <h2 class="section-title">Atuação</h2>
+      <div class="grid">
+        <div class="col-4">
+          <div class="card">
+            <h3>Professora Universitária</h3>
+            <p>Experiência em projetos integradores, metodologias ágeis e tecnologias web.</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <h3>Desenvolvedora Frontend</h3>
+            <p>Foco em acessibilidade, desempenho e UX. HTML, CSS e JavaScript.</p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <h3>Pesquisa & Inovação</h3>
+            <p>Interseção entre engenharia, educação e impacto social.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact">
+        <div class="card">
+          <p>Vamos conversar sobre aulas, projetos ou colaborações? Clique para escrever um e-mail.</p>
+          <div class="row">
+            <a class="btn btn-primary" href="mailto:contato@exemplo.com?subject=Olá%2C%20Pricylla!">Enviar e-mail</a>
+            <button class="btn btn-ghost" id="copyEmail2">Copiar e-mail</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Pricylla Cavalcante — Rosa & Branco 💗
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
